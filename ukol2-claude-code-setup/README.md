@@ -61,6 +61,11 @@ dependency-auditor.
 
 Ďalšie ukážkové prompty sú v [`prompts.md`](./prompts.md).
 
+**Reálny výstup**: [`example-output.md`](./example-output.md) je onboarding
+report vygenerovaný týmto setupom (skill `repo-analysis` zorganizoval prácu,
+delegoval architektúru subagentovi `code-explorer` a dependencies subagentovi
+`dependency-auditor`, dáta čerpal cez GitHub MCP).
+
 ## Hook v akcii
 
 PreToolUse hook automaticky zablokuje deštruktívne príkazy. Skús:

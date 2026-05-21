@@ -57,6 +57,20 @@ report-lukaskellerstein-my-ecommerce.md
 Súbor obsahuje sekcie: TL;DR, Základné info, Tech stack, Architektúra,
 Dependencies, Aktivita a zdravie, Odporúčané ďalšie kroky.
 
+**Ukážka reálneho behu**: pozri [`example-output.md`](./example-output.md)
+– skutočný výstup workflow pre repo `lukaskellerstein/my-ecommerce`.
+
+## Cena jedného behu
+
+Pre `lukaskellerstein/my-ecommerce` (Opus 4.7, 3 agenti):
+
+| Agent | Cena |
+|-------|------|
+| Scout | ~$0.26 |
+| Analyzer | ~$0.33 |
+| Reporter | ~$0.18 |
+| **Spolu** | **~$0.77** |
+
 ## Premenné prostredia
 
 | Premenná | Povinná | Popis |
