@@ -10,8 +10,6 @@ Demonštruje 4 hlavné kompozičné prvky:
 | **Subagenti** | `.claude/agents/*.md` | `dependency-auditor` + `code-explorer` |
 | **Hook** | `.claude/hooks/pretool_block_destructive.py` | Blokuje `git commit/push`, `rm -rf` |
 
-Pluginy ani marketplace **NIE SÚ** použité (v súlade so zadaním).
-
 ## Štruktúra
 
 ```
